@@ -1,0 +1,11 @@
+Protein-protein interaction sites are important regions on protein surfaces that mediate biological processes. Accurate prediction of protein-protein interaction sites can help researchers understand protein function, disease mechanisms, and drug design.
+
+Traditional methods often rely on handcrafted features such as position-specific scoring matrices, secondary structure, solvent accessibility, and physicochemical properties. These features can provide useful information, but they may not fully capture complex residue-level dependencies.
+
+Recently, deep learning methods have been widely used for protein-protein interaction site prediction. Graph neural networks can model residues as nodes and spatial relationships as edges. This allows the model to learn structural information from protein three-dimensional conformations.
+
+Protein language models such as ESM can generate contextual residue embeddings from amino acid sequences. These embeddings contain evolutionary and semantic information learned from large-scale protein sequence databases.
+
+A retrieval-augmented generation system, also known as RAG, usually includes document loading, text splitting, retrieval, and answer generation. The system first splits documents into smaller chunks, then retrieves relevant chunks according to the user's query, and finally sends the retrieved context to a large language model.
+
+In a simple RAG system, TF-IDF can be used as a lightweight retrieval method. Although TF-IDF does not understand deep semantic meaning, it is easy to implement and useful for learning the basic workflow of RAG.
